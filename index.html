@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi primera página</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        .card{
+            background: white;
+            width: 300px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        button{
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>Hola soy Diego 😎</h1>
+        <p>Hice esta página desde mi Mac.</p>
+
+        <button onclick="saludar()">
+            Presióname
+        </button>
+    </div>
+
+    <script>
+        function saludar(){
+            alert("¡Sí funciona profe!");
+        }
+    </script>
+
+</body>
+</html>
